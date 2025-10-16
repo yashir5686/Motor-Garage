@@ -4,7 +4,6 @@ void main() {
   runApp(MotorGarageApp());
 }
 
-/// Root app
 class MotorGarageApp extends StatelessWidget {
   const MotorGarageApp({super.key});
 
@@ -36,10 +35,6 @@ class MotorGarageApp extends StatelessWidget {
     );
   }
 }
-
-/// --------------------------
-/// MODELS & DUMMY DATA
-/// --------------------------
 
 class Service {
   final String name;
@@ -94,10 +89,6 @@ final List<Service> services = [
   ),
 ];
 
-/// --------------------------
-/// MAIN NAVIGATION
-/// --------------------------
-
 class MainNavigationScreen extends StatefulWidget {
   const MainNavigationScreen({super.key});
 
@@ -135,10 +126,6 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
     );
   }
 }
-
-/// --------------------------
-/// SERVICE LIST + DETAIL
-/// --------------------------
 
 class ServiceListScreen extends StatelessWidget {
   const ServiceListScreen({super.key});
@@ -218,10 +205,6 @@ class ServiceCard extends StatelessWidget {
     );
   }
 }
-
-/// --------------------------
-/// BOOKING FORM
-/// --------------------------
 
 class BookingForm extends StatefulWidget {
   final Service service;
@@ -533,10 +516,6 @@ class BookingConfirmationPage extends StatelessWidget {
   }
 }
 
-/// --------------------------
-/// BOOKING OPTIONS
-/// --------------------------
-
 class BookingOptionsScreen extends StatelessWidget {
   const BookingOptionsScreen({super.key});
 
@@ -642,10 +621,6 @@ class BookingOptionCard extends StatelessWidget {
     );
   }
 }
-
-/// --------------------------
-/// PROFILE SCREEN (simple mock)
-/// --------------------------
 
 class ProfileScreen extends StatelessWidget {
   const ProfileScreen({super.key});
